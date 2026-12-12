@@ -1,0 +1,1202 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#170710">
+
+<title>ALDIANO LOVE EXPERIENCE ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --pink: #ff739b;
+  --red: #ff315e;
+  --light: #ffd4df;
+  --bg: #170710;
+  --glass: rgba(255,255,255,.075);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: white;
+  font-family: 'Outfit', sans-serif;
+  overflow-x: hidden;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -3;
+  background:
+    radial-gradient(circle at 15% 20%, #b5215a55, transparent 35%),
+    radial-gradient(circle at 85% 75%, #6d164e55, transparent 35%),
+    linear-gradient(135deg,#180711,#320c20,#160711);
+}
+
+#particles {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.particle {
+  position: absolute;
+  bottom: -40px;
+  animation: floatUp linear forwards;
+  opacity: 0;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) rotate(0deg) scale(.5);
+    opacity: 0;
+  }
+  15% { opacity: .8; }
+  100% {
+    transform: translateY(-110vh) rotate(360deg) scale(1.4);
+    opacity: 0;
+  }
+}
+
+#glow {
+  position: fixed;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: #ff477e20;
+  filter: blur(80px);
+  pointer-events: none;
+  z-index: 0;
+  transform: translate(-50%,-50%);
+}
+
+#intro {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: #170710;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  transition: 1s;
+}
+
+.intro-content {
+  padding: 25px;
+}
+
+.intro-heart {
+  font-size: 85px;
+  display: block;
+  animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+  0%,100% { transform: scale(1); }
+  50% { transform: scale(1.22); }
+}
+
+.intro-content h1 {
+  font-family: 'Great Vibes', cursive;
+  color: #ff9bb8;
+  font-size: clamp(40px,9vw,75px);
+  margin: 20px 0;
+}
+
+.intro-content p {
+  color: #d7aabb;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+.enter-btn, .main-btn {
+  border: 1px solid #ff9bb8;
+  padding: 15px 32px;
+  border-radius: 50px;
+  background: linear-gradient(120deg,#ff315e,#d91463);
+  color: white;
+  font-weight: 600;
+  margin-top: 28px;
+  box-shadow: 0 0 30px #ff315e55;
+  transition: .3s;
+}
+
+.enter-btn:hover, .main-btn:hover {
+  transform: translateY(-4px) scale(1.04);
+  box-shadow: 0 0 40px #ff315e99;
+}
+
+nav {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: #ff8eac;
+}
+
+.nav-right {
+  display: flex;
+  gap: 22px;
+}
+
+.nav-right a {
+  text-decoration: none;
+  color: #eec6d3;
+  font-size: 12px;
+  transition: .3s;
+}
+
+.nav-right a:hover {
+  color: white;
+}
+
+.music-btn {
+  border: 1px solid #ff739b66;
+  border-radius: 30px;
+  padding: 9px 15px;
+  color: white;
+  background: #ff315e22;
+  font-size: 12px;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 110px 20px 70px;
+  position: relative;
+}
+
+.hero-content {
+  max-width: 850px;
+}
+
+.tag {
+  display: inline-block;
+  border: 1px solid #ff739b66;
+  background: #ff315e15;
+  color: #ffb1c7;
+  padding: 9px 18px;
+  border-radius: 30px;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(65px,12vw,125px);
+  font-weight: 400;
+  color: #ffb2c8;
+  line-height: 1.3;
+  text-shadow: 0 0 35px #ff315e66;
+  margin-top: 20px;
+}
+
+.hero h2 {
+  font-size: clamp(17px,4vw,25px);
+  font-weight: 300;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: #d6a8ba;
+  max-width: 520px;
+  margin: auto;
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+.hero-heart {
+  font-size: 85px;
+  margin-top: 30px;
+  display: inline-block;
+  filter: drop-shadow(0 0 25px #ff315e);
+  animation: pulse 1.5s infinite;
+}
+
+.scroll {
+  position: absolute;
+  bottom: 30px;
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: #d89aad;
+}
+
+section {
+  padding: 100px 8%;
+  position: relative;
+}
+
+.section-head {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.section-head small {
+  color: #ff779e;
+  letter-spacing: 4px;
+  font-size: 10px;
+}
+
+.section-head h2 {
+  font-family: 'Great Vibes', cursive;
+  color: #ffadc4;
+  font-size: clamp(45px,8vw,75px);
+  font-weight: 400;
+  margin: 12px 0;
+}
+
+.section-head p {
+  color: #bd92a3;
+  font-size: 13px;
+}
+
+.glass {
+  background: var(--glass);
+  border: 1px solid #ff9bb822;
+  border-radius: 25px;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 20px 60px #00000022;
+}
+
+.story-card {
+  max-width: 750px;
+  margin: auto;
+  padding: 45px;
+  text-align: center;
+}
+
+.story-card .big {
+  font-size: 60px;
+}
+
+.story-card p {
+  line-height: 2;
+  color: #e3bdca;
+  font-size: 15px;
+  margin-top: 20px;
+}
+
+.story-card h3 {
+  color: #ff9fba;
+  font-family: 'Great Vibes', cursive;
+  font-size: 40px;
+  margin-top: 25px;
+}
+
+.letter-wrap {
+  max-width: 650px;
+  margin: auto;
+  text-align: center;
+}
+
+.envelope {
+  position: relative;
+  width: min(100%,420px);
+  height: 260px;
+  margin: auto;
+  background: linear-gradient(145deg,#f34b78,#a71649);
+  border-radius: 12px;
+  cursor: pointer;
+  perspective: 1000px;
+  box-shadow: 0 20px 60px #ff315e33;
+}
+
+.envelope::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #d92c62;
+  clip-path: polygon(0 0,50% 58%,100% 0);
+  transform-origin: top;
+  transition: .8s;
+  z-index: 4;
+}
+
+.envelope.open::before {
+  transform: rotateX(180deg);
+  z-index: 0;
+}
+
+.envelope::after {
+  content: "❤️";
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  font-size: 40px;
+  z-index: 5;
+}
+
+.envelope.open::after {
+  opacity: 0;
+}
+
+.letter {
+  position: absolute;
+  left: 5%;
+  width: 90%;
+  height: 90%;
+  top: 5%;
+  background: #fff0f4;
+  color: #9c264e;
+  border-radius: 8px;
+  padding: 25px 15px;
+  transition: .8s;
+  z-index: 2;
+  overflow: hidden;
+}
+
+.envelope.open .letter {
+  transform: translateY(-150px);
+  height: 320px;
+  z-index: 6;
+  overflow: auto;
+}
+
+.letter h3 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 35px;
+}
+
+.letter p {
+  font-size: 12px;
+  line-height: 1.9;
+  margin-top: 15px;
+}
+
+.letter small {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.letter-instruction {
+  margin-top: 30px;
+  color: #d5a4b6;
+  font-size: 12px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.photo {
+  min-height: 260px;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  background: linear-gradient(135deg,#61213d,#ed7198);
+  border: 1px solid #ffb5c733;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  transition: .4s;
+}
+
+.photo:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px #ff315e44;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  inset: 0;
+}
+
+.photo span {
+  position: relative;
+  z-index: 1;
+  font-size: 35px;
+  text-shadow: 0 2px 10px #000;
+}
+
+.photo label {
+  position: absolute;
+  bottom: 12px;
+  font-size: 10px;
+  color: white;
+  z-index: 2;
+  background: #0007;
+  padding: 7px 12px;
+  border-radius: 20px;
+}
+
+.upload-btn {
+  display: block;
+  margin: 30px auto 0;
+  border: 1px solid #ff739b;
+  background: transparent;
+  color: #ffadc4;
+  border-radius: 30px;
+  padding: 13px 23px;
+}
+
+.counter {
+  max-width: 650px;
+  margin: auto;
+  padding: 40px;
+  text-align: center;
+}
+
+.counter h3 {
+  color: #ffb3c8;
+  font-family: 'Great Vibes', cursive;
+  font-size: 42px;
+}
+
+.counter-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 12px;
+  margin-top: 35px;
+}
+
+.counter-item {
+  background: #ff315e16;
+  border: 1px solid #ff739b33;
+  border-radius: 15px;
+  padding: 22px 5px;
+}
+
+.counter-item strong {
+  display: block;
+  color: #ff91b1;
+  font-size: 30px;
+}
+
+.counter-item span {
+  color: #c69aab;
+  font-size: 10px;
+}
+
+.love-meter {
+  max-width: 600px;
+  margin: auto;
+  padding: 40px;
+  text-align: center;
+}
+
+.love-meter h3 {
+  font-size: 22px;
+  margin-bottom: 25px;
+}
+
+.meter {
+  width: 100%;
+  height: 15px;
+  border-radius: 20px;
+  background: #ffffff18;
+  overflow: hidden;
+}
+
+.meter-fill {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg,#ff315e,#ff9eb9);
+  border-radius: 20px;
+  transition: 1.5s;
+}
+
+#meterText {
+  font-size: 45px;
+  color: #ff91b1;
+  margin-top: 20px;
+  font-weight: 800;
+}
+
+.surprise {
+  text-align: center;
+  max-width: 750px;
+  margin: auto;
+  padding: 60px 25px;
+}
+
+.surprise h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 65px;
+  color: #ffadc4;
+}
+
+#surpriseText {
+  color: #e5b9c8;
+  line-height: 2;
+  margin-top: 20px;
+}
+
+footer {
+  padding: 35px 20px;
+  text-align: center;
+  border-top: 1px solid #ff739b22;
+  color: #c28fa3;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+footer span {
+  color: #ff739b;
+}
+
+#toast {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translate(-50%,100px);
+  background: #fff0f4;
+  color: #a7194b;
+  padding: 15px 25px;
+  border-radius: 30px;
+  z-index: 200;
+  transition: .5s;
+  font-size: 13px;
+  text-align: center;
+  width: max-content;
+  max-width: 90%;
+}
+
+#toast.show {
+  transform: translate(-50%,0);
+}
+
+.confetti {
+  position: fixed;
+  top: -20px;
+  z-index: 150;
+  pointer-events: none;
+  animation: confettiFall 3s linear forwards;
+}
+
+@keyframes confettiFall {
+  to {
+    transform: translateY(110vh) rotate(800deg);
+    opacity: 0;
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: .9s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media(max-width:700px) {
+  nav {
+    padding: 20px 5%;
+  }
+  .nav-right {
+    display: none;
+  }
+  section {
+    padding: 75px 6%;
+  }
+  .gallery {
+    grid-template-columns: repeat(2,1fr);
+    gap: 12px;
+  }
+  .photo {
+    min-height: 190px;
+  }
+  .counter-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+  .story-card {
+    padding: 30px 20px;
+  }
+  .envelope {
+    height: 220px;
+  }
+  .envelope.open .letter {
+    transform: translateY(-120px);
+  }
+  .love-meter {
+    padding: 25px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles"></div>
+<div id="glow"></div>
+
+<!-- INTRO -->
+<div id="intro">
+  <div class="intro-content">
+    <span class="intro-heart">❤️</span>
+    <p>A SPECIAL EXPERIENCE FOR</p>
+    <h1>Someone Special</h1>
+    <p>A LITTLE WORLD MADE WITH LOVE</p>
+    <button class="enter-btn" onclick="enterWebsite()">
+      OPEN MY HEART ❤️
+    </button>
+  </div>
+</div>
+
+<!-- NAVIGATION -->
+<nav>
+  <div class="logo">ALDIANO<span style="color:#ff739b">.</span></div>
+
+  <div class="nav-right">
+    <a href="#home">HOME</a>
+    <a href="#story">STORY</a>
+    <a href="#letter">LETTER</a>
+    <a href="#gallery">GALLERY</a>
+  </div>
+
+  <button class="music-btn" id="musicBtn" onclick="toggleMusic()">
+    ♫ MUSIC OFF
+  </button>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="home">
+  <div class="hero-content reveal">
+    <span class="tag">A LITTLE WORLD OF LOVE</span>
+
+    <h1>Someone Special</h1>
+
+    <h2>YOU ARE MY FAVORITE PERSON</h2>
+
+    <p>
+      Ada banyak hal indah di dunia ini,
+      tetapi ada satu hal yang membuat semuanya
+      terasa lebih istimewa. Kehadiranmu.
+    </p>
+
+    <div class="hero-heart">💗</div>
+
+    <br>
+    <button class="main-btn"
+      onclick="document.getElementById('story').scrollIntoView()">
+      EXPLORE OUR STORY ↓
+    </button>
+  </div>
+
+  <div class="scroll">SCROLL TO DISCOVER ↓</div>
+</header>
+
+<!-- STORY -->
+<section id="story">
+  <div class="section-head reveal">
+    <small>CHAPTER 01</small>
+    <h2>A Beautiful Feeling</h2>
+    <p>Sebuah cerita sederhana tentang seseorang yang istimewa.</p>
+  </div>
+
+  <div class="story-card glass reveal">
+    <div class="big">🌹</div>
+
+    <p>
+      Terkadang, kebahagiaan tidak selalu berasal dari
+      sesuatu yang besar. Bisa saja berasal dari
+      percakapan sederhana, perhatian kecil,
+      dan seseorang yang selalu berhasil
+      membuat hari terasa lebih menyenangkan.
+    </p>
+
+    <h3>You are special.</h3>
+  </div>
+</section>
+
+<!-- LETTER -->
+<section id="letter">
+  <div class="section-head reveal">
+    <small>CHAPTER 02</small>
+    <h2>A Letter For You</h2>
+    <p>Ada sesuatu yang ingin aku sampaikan.</p>
+  </div>
+
+  <div class="letter-wrap reveal">
+    <div class="envelope" id="envelope"
+      onclick="openLetter()">
+
+      <div class="letter">
+        <h3>Dear Someone Special,</h3>
+
+        <p>
+          Terima kasih telah menjadi bagian
+          dari cerita yang indah.
+          Semoga setiap langkahmu dipenuhi
+          kebahagiaan, harapan, dan hal-hal baik.
+          Jangan pernah berhenti menjadi dirimu sendiri.
+          Kamu berharga dan pantas mendapatkan
+          banyak kebahagiaan. ❤️
+        </p>
+
+        <small>With love, Aldiano 💗</small>
+      </div>
+
+    </div>
+
+    <p class="letter-instruction">
+      ✨ KLIK AMPLOP UNTUK MEMBUKA SURAT ✨
+    </p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="section-head reveal">
+    <small>CHAPTER 03</small>
+    <h2>Little Memories</h2>
+    <p>Tempat menyimpan momen-momen istimewa.</p>
+  </div>
+
+  <div class="gallery reveal">
+
+    <div class="photo">
+      <span>🌸</span>
+      <label>Beautiful Moment 01</label>
+    </div>
+
+    <div class="photo">
+      <span>💗</span>
+      <label>Beautiful Moment 02</label>
+    </div>
+
+    <div class="photo">
+      <span>🌹</span>
+      <label>Beautiful Moment 03</label>
+    </div>
+
+    <div class="photo">
+      <span>🦋</span>
+      <label>Beautiful Moment 04</label>
+    </div>
+
+    <div class="photo">
+      <span>✨</span>
+      <label>Beautiful Moment 05</label>
+    </div>
+
+    <div class="photo">
+      <span>❤️</span>
+      <label>Beautiful Moment 06</label>
+    </div>
+
+  </div>
+
+  <label class="upload-btn">
+    + ADD YOUR PHOTOS
+    <input type="file" id="photoUpload"
+      accept="image/*" multiple hidden>
+  </label>
+</section>
+
+<!-- COUNTER -->
+<section>
+  <div class="section-head reveal">
+    <small>CHAPTER 04</small>
+    <h2>Every Little Second</h2>
+    <p>Waktu terus berjalan, dan setiap momen punya arti.</p>
+  </div>
+
+  <div class="counter glass reveal">
+    <h3>Time is Precious ❤️</h3>
+
+    <div class="counter-grid">
+      <div class="counter-item">
+        <strong id="days">00</strong>
+        <span>DAYS</span>
+      </div>
+
+      <div class="counter-item">
+        <strong id="hours">00</strong>
+        <span>HOURS</span>
+      </div>
+
+      <div class="counter-item">
+        <strong id="minutes">00</strong>
+        <span>MINUTES</span>
+      </div>
+
+      <div class="counter-item">
+        <strong id="seconds">00</strong>
+        <span>SECONDS</span>
+      </div>
+    </div>
+
+    <p style="font-size:11px;color:#c69aab;margin-top:25px">
+      Waktu sejak website ini dibuka.
+    </p>
+  </div>
+</section>
+
+<!-- LOVE METER -->
+<section>
+  <div class="section-head reveal">
+    <small>CHAPTER 05</small>
+    <h2>Love Meter</h2>
+    <p>Seberapa besar kebahagiaan yang bisa dibagikan?</p>
+  </div>
+
+  <div class="love-meter glass reveal">
+    <h3>MEASURE THE HAPPINESS 💗</h3>
+
+    <div class="meter">
+      <div class="meter-fill" id="meterFill"></div>
+    </div>
+
+    <div id="meterText">0%</div>
+
+    <button class="main-btn" onclick="startMeter()">
+      DISCOVER THE MAGIC ✨
+    </button>
+  </div>
+</section>
+
+<!-- SURPRISE -->
+<section>
+  <div class="surprise glass reveal">
+    <small style="letter-spacing:4px;color:#ff9db8">
+      THE FINAL CHAPTER
+    </small>
+
+    <h2>One Last Surprise</h2>
+
+    <p id="surpriseText">
+      Ada satu pesan terakhir yang menunggu untuk dibuka...
+    </p>
+
+    <button class="main-btn" onclick="finalSurprise()">
+      OPEN MY SURPRISE 💝
+    </button>
+  </div>
+</section>
+
+<footer>
+  MADE WITH <span>♥</span> BY ALDIANO
+  <br><br>
+  ALDIANO LOVE EXPERIENCE © 2026
+</footer>
+
+<div id="toast"></div>
+
+<script>
+
+// ==================================
+// ALDIANO LOVE EXPERIENCE
+// ==================================
+
+const $ = id => document.getElementById(id);
+
+// INTRO
+function enterWebsite() {
+  $('intro').style.opacity = '0';
+  $('intro').style.pointerEvents = 'none';
+
+  setTimeout(() => {
+    $('intro').style.display = 'none';
+  }, 1000);
+
+  toast("Welcome to my little world ❤️");
+  startMusic();
+}
+
+// FLOATING PARTICLES
+const symbols = ['❤️','💗','💕','✨','🌸','💖','🌹'];
+
+function createParticle() {
+  const p = document.createElement('div');
+
+  p.className = 'particle';
+  p.innerText = symbols[
+    Math.floor(Math.random() * symbols.length)
+  ];
+
+  p.style.left = Math.random() * 100 + 'vw';
+  p.style.fontSize = (12 + Math.random() * 23) + 'px';
+  p.style.animationDuration = (7 + Math.random() * 9) + 's';
+
+  $('particles').appendChild(p);
+
+  setTimeout(() => p.remove(), 17000);
+}
+
+setInterval(createParticle, 350);
+
+// MOUSE GLOW
+document.addEventListener('mousemove', e => {
+  $('glow').style.left = e.clientX + 'px';
+  $('glow').style.top = e.clientY + 'px';
+});
+
+// SCROLL REVEAL
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.15 });
+
+document.querySelectorAll('.reveal').forEach(el => {
+  observer.observe(el);
+});
+
+// ENVELOPE
+let letterOpened = false;
+
+function openLetter() {
+  $('envelope').classList.toggle('open');
+  letterOpened = !letterOpened;
+
+  if(letterOpened) {
+    toast("A special letter just for you 💌");
+  }
+}
+
+// PHOTO UPLOAD
+$('photoUpload').addEventListener('change', function(e) {
+  const files = [...e.target.files];
+  const gallery = document.querySelector('.gallery');
+
+  files.forEach(file => {
+    if(!file.type.startsWith('image/')) return;
+
+    const reader = new FileReader();
+
+    reader.onload = function(event) {
+      const photo = document.createElement('div');
+      photo.className = 'photo';
+
+      const img = document.createElement('img');
+      img.src = event.target.result;
+      img.alt = 'Uploaded memory';
+
+      const label = document.createElement('label');
+      label.textContent = file.name;
+
+      photo.appendChild(img);
+      photo.appendChild(label);
+      gallery.appendChild(photo);
+    };
+
+    reader.readAsDataURL(file);
+  });
+
+  toast("Your memories have been added 📸");
+});
+
+// TIME COUNTER
+const startTime = Date.now();
+
+function updateCounter() {
+  const diff = Math.floor((Date.now() - startTime) / 1000);
+
+  $('days').textContent = String(Math.floor(diff / 86400)).padStart(2,'0');
+  $('hours').textContent = String(Math.floor(diff % 86400 / 3600)).padStart(2,'0');
+  $('minutes').textContent = String(Math.floor(diff % 3600 / 60)).padStart(2,'0');
+  $('seconds').textContent = String(diff % 60).padStart(2,'0');
+}
+
+setInterval(updateCounter, 1000);
+updateCounter();
+
+// LOVE METER
+function startMeter() {
+  const fill = $('meterFill');
+  const text = $('meterText');
+
+  fill.style.width = '0%';
+  text.textContent = '0%';
+
+  let value = 0;
+
+  const interval = setInterval(() => {
+    value += 1;
+    fill.style.width = value + '%';
+    text.textContent = value + '%';
+
+    if(value >= 100) {
+      clearInterval(interval);
+      toast("100% Happiness Unlocked! ❤️");
+      confetti();
+    }
+  }, 25);
+}
+
+// CONFETTI
+function confetti() {
+  for(let i = 0; i < 90; i++) {
+    const c = document.createElement('div');
+
+    c.className = 'confetti';
+    c.textContent = symbols[
+      Math.floor(Math.random() * symbols.length)
+    ];
+
+    c.style.left = Math.random() * 100 + 'vw';
+    c.style.fontSize = (12 + Math.random() * 22) + 'px';
+    c.style.animationDuration = (2 + Math.random() * 3) + 's';
+
+    document.body.appendChild(c);
+
+    setTimeout(() => c.remove(), 5500);
+  }
+}
+
+// FINAL SURPRISE
+function finalSurprise() {
+  const message =
+    "Untuk Someone Special: Semoga hari-harimu selalu indah. " +
+    "Jangan pernah kehilangan senyum, semangat, dan harapan. " +
+    "Terima kasih sudah menjadi seseorang yang istimewa. " +
+    "You deserve all the beautiful things in this world. ❤️";
+
+  $('surpriseText').textContent = message;
+
+  confetti();
+  toast("A little happiness for you! 💖");
+}
+
+// TOAST
+let toastTimer;
+
+function toast(message) {
+  const el = $('toast');
+
+  el.textContent = message;
+  el.classList.add('show');
+
+  clearTimeout(toastTimer);
+
+  toastTimer = setTimeout(() => {
+    el.classList.remove('show');
+  }, 3000);
+}
+
+// ==================================
+// ORIGINAL ROMANTIC MUSIC GENERATOR
+// ==================================
+
+let audioCtx = null;
+let musicPlaying = false;
+let musicTimer = null;
+let noteIndex = 0;
+
+const melody = [
+  261.63,329.63,392.00,329.63,
+  293.66,349.23,440.00,349.23,
+  261.63,329.63,392.00,523.25,
+  440.00,392.00,329.63,293.66
+];
+
+function playNote(freq, duration) {
+  if(!audioCtx || audioCtx.state !== 'running') return;
+
+  const osc = audioCtx.createOscillator();
+  const gain = audioCtx.createGain();
+
+  osc.type = 'sine';
+  osc.frequency.value = freq;
+
+  gain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+  gain.gain.exponentialRampToValueAtTime(
+    0.045, audioCtx.currentTime + 0.1
+  );
+  gain.gain.exponentialRampToValueAtTime(
+    0.0001, audioCtx.currentTime + duration
+  );
+
+  osc.connect(gain);
+  gain.connect(audioCtx.destination);
+
+  osc.start();
+  osc.stop(audioCtx.currentTime + duration + 0.1);
+}
+
+function startMusic() {
+  if(musicPlaying) return;
+
+  const AudioContextClass =
+    window.AudioContext || window.webkitAudioContext;
+
+  if(!AudioContextClass) {
+    toast("Audio tidak didukung browser ini.");
+    return;
+  }
+
+  if(!audioCtx) audioCtx = new AudioContextClass();
+
+  audioCtx.resume().then(() => {
+    musicPlaying = true;
+    $('musicBtn').textContent = '♫ MUSIC ON';
+
+    musicTimer = setInterval(() => {
+      playNote(melody[noteIndex], 0.7);
+      noteIndex = (noteIndex + 1) % melody.length;
+    }, 650);
+  }).catch(() => {
+    toast("Musik tidak dapat diputar.");
+  });
+}
+
+function stopMusic() {
+  musicPlaying = false;
+  clearInterval(musicTimer);
+  $('musicBtn').textContent = '♫ MUSIC OFF';
+}
+
+function toggleMusic() {
+  if(musicPlaying) {
+    stopMusic();
+  } else {
+    startMusic();
+  }
+}
+
+</script>
+
+</body>
+</html>
